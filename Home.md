@@ -9,7 +9,7 @@ This wiki page provides instructions on how to initialize a new EKS cluster in A
 - Create GitHub Secrets for AWS_ACCESS_KEY_ID and AWS_SECRET_ACCESS_KEY
 - Update backend.hcl with your S3 bucket details
 - Merge backend.hcl into the master branch
-- GitHub Actions trigger a deployment and provision a EKS cluster in AWS
+- GitHub Actions will now trigger a deployment and provision a EKS cluster in AWS
 
 ## Create a new repository
 Start by creating a new GitHub repository by using this template repository. Click on the **Use this template** button as shown below
