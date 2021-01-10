@@ -193,10 +193,16 @@ This completes the `Terraform Cloud` configuration. The GitHub Actions CI/CD Pip
 
 #### Run the standard Terraform workflow commands
 
-Start by initializing Terraform using the below command
+Start by initializing Terraform to use Terraform Cloud using the below command
 
 ```bash
-terraform init
+terraform init -backend-config=backend.hcl
+```
+
+or initialize Terraform to use S3
+
+```bash
+terraform init -backend-config=backend_s3.hcl
 ```
 
  To validate your terraform project, run the below command
