@@ -193,6 +193,12 @@ This completes the `Terraform Cloud` configuration. The GitHub Actions CI/CD Pip
 
 #### Run the standard Terraform workflow commands
 
+Start by initializing Terraform using the below command
+
+```bash
+terraform init
+```
+
  To validate your terraform project, run the below command
 
  ```bash
