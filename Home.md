@@ -11,6 +11,8 @@ This wiki page provides instructions on how to initialize a new EKS cluster in A
 - Merge backend.hcl into the master branch
 - GitHub Actions will now trigger a deployment and provision a EKS cluster in AWS
 
+>> AWS does charge $0.10 per hr for an active EKS cluster. It takes approximately 15 minutes for the cluster to be created. The cluster and all AWS resources can be deleted by editing the `terraform.yml` file in the `.github/workflow` folder. Change the value of the APPLY_DESTROY environment variable to `destroy` and merge the file into the master branch. This will trigger a GitHub Actions pipeline and will delete the EKS cluster
+
 ## Create a new repository
 Start by creating a new GitHub repository by using this template repository. Click on the **Use this template** button as shown below
   
